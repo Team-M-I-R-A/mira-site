@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 import './globals.css'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'M I R A — Trouvez votre logement en quelques clics',
   description:
     'La première plateforme de location de logements premium adaptée aux réalités congolaises. Paiement sécurisé via Mobile Money, disponible bientôt.',

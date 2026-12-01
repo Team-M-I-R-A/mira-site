@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ChevronRight, Mail } from "lucide-react";
 import { getAllPolicies, getPolicy, getPolicyGroups } from "@/lib/policies";
+import { SITE_URL } from "@/lib/site";
 import Markdown from "@/components/Markdown";
 import PolicyIcon from "@/components/policies/PolicyIcon";
 
@@ -27,6 +28,7 @@ export async function generateMetadata({
   return {
     title: `${policy.title} — M I R A`,
     description: policy.description,
+    alternates: { canonical: `${SITE_URL}/policies/${policy.slug}` },
     openGraph: {
       title: `${policy.title} — M I R A`,
       description: policy.description,

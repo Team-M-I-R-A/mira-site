@@ -12,11 +12,13 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import { APP_URL } from "@/lib/config";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "À propos — M I R A",
   description:
     "MIRA est une plateforme congolaise de location immobilière qui connecte voyageurs et propriétaires autour d'une expérience simple, transparente et adaptée aux réalités locales.",
+  alternates: { canonical: `${SITE_URL}/a-propos` },
 };
 
 const values = [

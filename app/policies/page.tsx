@@ -3,11 +3,13 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Mail } from "lucide-react";
 import { getPolicyGroups } from "@/lib/policies";
 import PolicyIcon from "@/components/policies/PolicyIcon";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Centre d'aide & documents légaux — M I R A",
   description:
     "Retrouvez les conditions d'utilisation, la politique de confidentialité, les règles de remboursement et toutes les politiques de MIRA.",
+  alternates: { canonical: `${SITE_URL}/policies` },
 };
 
 export default function PoliciesPage() {
